@@ -1,3 +1,3 @@
 User-agent: *
 Disallow: /
-Sitemap: https://marine-supply-blueprint-4375.opadimasik.chatgpt.site/sitemap.xml
+Sitemap: https://opadiman.github.io/marine-supply/sitemap.xml
