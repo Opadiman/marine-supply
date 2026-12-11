@@ -1,0 +1,9 @@
+.venv/
+private/
+node_modules/
+qa/
+.hallmark/
+.sites-local/
+.sites-checkout/
+*.tar.gz
+.env
