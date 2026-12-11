@@ -15,7 +15,12 @@ async function adapt(directory) {
     else if (/\.(html|css)$/.test(entry.name)) {
       const source = await readFile(path, 'utf8');
       // Prefix local URLs, including each URL in responsive image srcsets.
-      await writeFile(path, source.replace(/(["'\s(])\/(?!\/)/g, `$1${base}/`));
+      const adapted = entry.name.endsWith('.html')
+        ? source
+          .replace(/((?:href|src|poster|data-src)=")\/(?!\/)/g, `$1${base}/`)
+          .replace(/srcset="([^"]*)"/g, (_, value) => `srcset="${value.replace(/(^|,\s*)\/(?!\/)/g, `$1${base}/`)}"`)
+        : source.replace(/(url\(["']?)\/(?!\/)/g, `$1${base}/`);
+      await writeFile(path, adapted);
     }
   }
 }
