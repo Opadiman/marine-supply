@@ -48,7 +48,7 @@ npm test
 
 ## GitHub Pages
 
-Публикация: https://opadiman.github.io/marine-supply/
+Публикация: https://ttk-hermes.ru/
 
 После правок выполните npm run build:pages и отправьте изменения в main. GitHub Pages публикует каталог docs этой ветки автоматически.
 

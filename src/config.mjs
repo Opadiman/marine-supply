@@ -11,7 +11,7 @@ export const config = {
   ogrn: '1162536061027',
   address: '690002, г. Владивосток, Океанский проспект 123, кв. 75',
   director: 'Бобер Александр Николаевич',
-  siteUrl: process.env.SITE_URL || 'https://marine-supply-blueprint-4375.opadimasik.chatgpt.site',
+  siteUrl: process.env.SITE_URL || 'https://ttk-hermes.ru',
   // Show documentary footage only in the private demonstration until publication rights are confirmed.
   showVideo: process.env.SHOW_PROJECT_VIDEO !== 'false',
   indexable: process.env.INDEXABLE === 'true',
